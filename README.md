@@ -101,3 +101,29 @@ Trezzo demonstrates the ability to design, build, debug and iterate on a large f
 
 This repository is a curated portfolio showcase.  
 Production secrets, environment files, database dumps and internal backups are intentionally excluded.
+
+## Key engineering challenges solved
+
+- Multi-domain architecture separation
+- Authentication and protected route flows
+- Realtime messaging workflows
+- Wallet and manual payment logic
+- User/profile role separation
+- Public SEO page architecture
+- Frontend/backend integration
+- Production debugging and diagnostics
+- Scalable module organization
+
+## Candidate profile
+
+Full-Stack Developer focused on building real products rather than isolated demo projects.
+
+Areas of work:
+
+- SaaS development
+- Product engineering
+- Frontend + backend architecture
+- Realtime systems
+- Authentication/security
+- UX and user flows
+- Platform design
