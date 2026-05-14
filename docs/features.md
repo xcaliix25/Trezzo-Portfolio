@@ -1,11 +1,19 @@
 # Features
 
-## Social
+## Social network
 
-- Feed
-- Profiles
+- User feed
+- Creator profiles
 - Public guest layer
-- Creator content flow
+- Content publishing
+- Profile-based user flows
+
+## Digital products
+
+- Creator-oriented product layer
+- Sales-oriented product structure
+- Product publishing logic
+- Separation from marketplace domain
 
 ## Marketplace
 
@@ -13,23 +21,52 @@
 - Categories
 - Listing creation flow
 - Public marketplace pages
+- Scalable marketplace direction
 
-## Work
+## Auctions / bazaar
 
-- Work landing page
+- Auction module
+- Auction creation flow
+- Detail pages
+- Social/feed integration direction
+
+## Work platform
+
+- Dedicated Work layer
+- New Work profiles
 - Job listings
-- CV Builder
 - Company / candidate workflows
+- CV Builder
+- Work documents and profile logic
 
-## Messaging
+## Messaging and communication
 
 - Messenger
-- User-to-user communication
-- Notification-ready architecture
+- Realtime communication
+- Socket.IO architecture
+- Rooms
+- Calls / communication layer
+- User-to-user workflows
 
-## Monetization
+## Payments and wallet
 
-- Membership plans
-- Stripe payment flow
-- Affiliate logic
-- Digital product sales foundation
+- Manual payments
+- Internal wallet/profile balance direction
+- Membership/payment logic
+- Platform monetization workflows
+
+## Security
+
+- Password hashing
+- 2FA logic
+- Protected routes
+- Account/profile separation
+- Cyber protection direction
+
+## Growth modules
+
+- Affiliate system
+- Courses
+- Funnel builder
+- SEO landing pages
+- Public share previews

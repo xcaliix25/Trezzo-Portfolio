@@ -1,55 +1,85 @@
 # Trezzo — Full-Stack SaaS Platform
 
-Trezzo is a production-oriented full-stack SaaS platform built as a real product, not a tutorial project.
+Trezzo is a production-oriented full-stack SaaS platform built as a real product over a long development cycle.
 
 Live: https://trezzo.cz
 
-## What Trezzo includes
+## Product scope
 
-- Social feed and public guest layer
-- Marketplace listings and category flows
-- Work portal for jobs, candidates and companies
-- CV Builder with export-ready UI
-- Messenger and user communication flows
-- Creator profiles and content publishing
-- Digital products architecture
-- Affiliate sharing and tracking foundation
-- Membership and payment flows
-- SEO landing pages and public share previews
+Trezzo combines multiple product layers into one ecosystem:
 
-## Full-Stack scope
+- Social network and creator feed
+- Digital product creation and sales
+- Marketplace listings
+- Auctions / bazaar
+- Work platform with dedicated profiles
+- CV Builder and work tools
+- Messenger, rooms and realtime communication
+- Calls / communication layer
+- Affiliate system
+- Courses
+- Funnel builder
+- Manual payments and internal wallet logic
+- Cyber protection and account security
+
+## Full-Stack engineering scope
 
 ### Frontend
 
-- Vue 3 SPA
-- Vite build setup
-- Component-based UI
-- Responsive layouts
-- Router-based product modules
-- Form-heavy workflows
-- SEO-oriented public pages
+- Vue 3
+- Vite
+- JavaScript
+- TypeScript
+- Angular module work
+- Responsive UI
+- Component-based architecture
+- Route-based product modules
+- SEO-focused public pages
 - Production UI debugging
 
 ### Backend
 
-- Node.js backend
-- REST API architecture
-- MongoDB data layer
+- Node.js
+- Express-style REST API
+- MongoDB / Mongoose
+- PostgreSQL / Prisma
+- Socket.IO realtime communication
+- Auth and protected routes
+- 2FA-ready security layer
+- Password hashing
+- Manual payments
+- Wallet/profile balance logic
+- Modular controllers, services and routes
+
+### Product modules
+
+- Social feed
+- Creator profiles
+- 4 account/profile types
+- Work profiles and separate Work layer
+- Marketplace
+- Auctions
+- Digital products
+- Courses
+- Affiliate
+- Messenger
+- Rooms and calls
+- Funnel builder
+- Cyber protection
+- Payments and wallet flows
+
+## Security and architecture
+
+Trezzo includes security-focused implementation areas:
+
 - JWT authentication
-- Cookie/session security
-- Payment flow integration
-- File/upload-ready architecture
-- Modular controllers and services
-
-### Product engineering
-
-- Real user flows
-- Feature architecture
-- Debugging and diagnostics
-- Scalable module separation
-- Frontend/backend integration
-- Security-aware development
-- Production-oriented thinking
+- Cookie/session handling
+- Password hashing
+- Two-factor authentication logic
+- Protected API routes
+- User/account separation
+- Role/profile based logic
+- Private production secrets excluded from this repository
 
 ## Screenshots
 
@@ -67,7 +97,7 @@ Live: https://trezzo.cz
 
 ## Why this project matters
 
-Trezzo demonstrates the ability to design, build and iterate on a large full-stack application with multiple interconnected domains.
+Trezzo demonstrates the ability to design, build, debug and iterate on a large full-stack SaaS system with many interconnected domains.
 
-This portfolio repository is a curated showcase.  
-Private production secrets, environment files, database dumps and internal backups are intentionally excluded.
+This repository is a curated portfolio showcase.  
+Production secrets, environment files, database dumps and internal backups are intentionally excluded.
